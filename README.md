@@ -12,7 +12,7 @@ Each notebook focuses on a specific concept, combining theory with practical imp
 ## 📂 Repository Structure
 
 code  
-    ├── Research Models
+    ├── Research Models  
     │   ├── multi-arm-bandit.ipynb  
     │   ├── q-learning.ipynb  
     │   ├── svm.ipynb  
