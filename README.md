@@ -1,133 +1,130 @@
-# Quantum Machine Learning for Strategic Decision Making
+# Machine Learning & Reinforcement Learning Algorithms
 
-This repository is currently under developement for implementation of quantum machine learning on strategic decision making for optimal output
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-## Stage 1 — Learn Only the Needed Quantum Basics
+This repository contains a collection of Jupyter notebooks implementing fundamental machine learning, decision-making, and reinforcement learning algorithms.
+Each notebook focuses on a specific concept, combining theory with practical implementation for educational and experimental purposes.
 
-- **Goal**: Understand enough quantum computing to implement QML.
+---
 
-    *Day 1–2*: Minimum QC Theory
+## 📂 Repository Structure
 
-    Everyone learns:
+code  
+    ├── Research Models
+    │   ├── multi-arm-bandit.ipynb  
+    │   ├── q-learning.ipynb  
+    │   ├── svm.ipynb  
+    ├── actor-critic.ipynb  
+    ├── bayesian-decision-making.ipynb  
+    ├── logistic-regression.ipynb  
+    ├── multi-arm-bandit.ipynb  
+    ├── neural-network.ipynb  
+    ├── policy-gradient.ipynb  
+    ├── q-learning.ipynb  
+    └── svm.ipynb  
 
-    - Qubits & superposition
-    - Basic gates (X, Y, Z, H, CNOT, Rotation gates)
-    - Measurement
-    - Quantum circuits
+---
 
-    Use:
-    - Qiskit textbook (free)
-    - PennyLane “Intro to Quantum” tutorials
+## Research Paper
 
-    *Day 3–4*: What is QML?
+The following algorithms are specifically used in the research paper:
 
-    Learn:
-    - Angle embedding
-    - Amplitude embedding
-    - Variational Quantum Circuits (VQC)
-    - Quantum Neural Networks (QNNs)
-    - Hybrid quantum-classical training
+1. [Support Vector Machine (SVM)](https://github.com/TechMLW/QuantFP/blob/master/code/svm.ipynb)
+2. [Multi-Armed Bandit](https://github.com/TechMLW/QuantFP/blob/master/code/multi-arm-bandit.ipynb)
+3. [Q-Learning](https://github.com/TechMLW/QuantFP/blob/master/code/q-learning.ipynb)
 
-    Watch:
-    - Xanadu PennyLane QML crash course
-    - Qiskit ML playlist
+---
 
-    *Day 5–7*: Divide Topics for Literature Review
-    Each member summarizes 3–4 papers.
+## 📘 Notebook Descriptions
 
-    Topics:
-    - QML basics
-    - VQC for classification
-    - QRL (Quantum Reinforcement Learning)
-    - Quantum advantage claims
-    - Applications in strategy: finance, optimization, multi-agent systems
+1. [Logistic Regression](https://github.com/TechMLW/QuantFP/blob/master/code/logistic-regression.ipynb)
+    - Binary classification using logistic regression
+    - Model formulation, training, and evaluation
+    -Gradient-based optimization
 
-    Deliverables by end of Week 1:  
-    ✔ Literature survey  
-    ✔ Understand VQC models  
-    ✔ Choose QML framework: PennyLane (recommended)  
+2. [Support Vector Machine (SVM)](https://github.com/TechMLW/QuantFP/blob/master/code/svm.ipynb)
+    - Linear and margin-based classification
+    - Decision boundaries and hinge loss
+    - Practical implementation from scratch
 
-    *Week 2* — Build QML Foundations
+3. [Neural Network](https://github.com/TechMLW/QuantFP/blob/master/code/neural-network.ipynb)
+    - Feedforward neural network implementation
+    - Activation functions and backpropagation
+    - Training and inference workflow
 
-- **Goal**: Implement small QML models so your team becomes comfortable.
+4. [Bayesian Decision Making](https://github.com/TechMLW/QuantFP/blob/master/code/bayesian-decision-making.ipynb)
+    - Probabilistic reasoning under uncertainty
+    - Bayesian inference and decision rules
+    - Applications to optimal decision policies
 
-    Choose one framework:
-    - PennyLane + PyTorch (easiest)
-    - Qiskit Machine Learning
+5. [Multi-Armed Bandit](https://github.com/TechMLW/QuantFP/blob/master/code/multi-arm-bandit.ipynb)
+    - Exploration vs. exploitation trade-off
+    - ε-greedy and related strategies
+    - Performance comparison of bandit algorithms
 
-    *Day 8–10*: Everyone Implements a Simple QML Classifier
-    
-    Example tutorial to follow:
-    - PennyLane “Variational Classifier”
-    - Build model on Iris dataset
-    - Team Member B leads.
+6. [Q-Learning](https://github.com/TechMLW/QuantFP/blob/master/code/q-learning.ipynb)
+    - Model-free reinforcement learning
+    - Q-table updates and temporal-difference learning
+    - Policy derivation from learned values
 
-    *Day 11–13*: Play With More Complex QML Models
+7. [Policy Gradient](https://github.com/TechMLW/QuantFP/blob/master/code/policy-gradient.ipynb)
+    - Direct policy optimization methods
+    - Stochastic policies and gradient estimation
+    - Reinforcement learning with function approximation
 
-    Optional models:
-    - Quantum Kernel-based SVM
-    - QAOA for optimization
-    - VQC for regression
+8. [Actor-Critic](https://github.com/TechMLW/QuantFP/blob/master/code/actor-critic.ipynb)
+    - Hybrid value-based and policy-based approach
+    - Actor and critic architecture
+    - Advantage estimation and learning stability
 
-    *Day 14*: Decide the Final Experiment Setup
-    
-    Pick ONE for your research experiment:
-    - Option A: QML for Game-Theoretic Decisions
-        - Predict opponent action
-        - Quantum classifier for rock-paper-scissors strategy
-    - Option B: QML for Multi-Armed Bandit Decisions (Best choice)
-        - Use a VQC to predict best arm
-        - Compare with classical models
-        - wShow regret curves
-    - Option C: QML for Supply Chain / Pricing decision
-    - Classify optimal pricing or inventory action
-    - Team D finalizes choice and dataset.
+---
 
-    Deliverables by end of Week 2:  
-    ✔ Working QML models  
-    ✔ Classical ML baseline models ready  
-    ✔ Final idea + dataset/environment chosen  
+## 🛠️ Requirements
 
-    *Week 3* — Implement the Strategic Decision-Making Model
+To run the notebooks, ensure the following are installed:
 
-- **Goal**: Apply QML to your decision-making task.
+- Python 3.8+
+- Jupyter Notebook / JupyterLab
+- NumPy
+- Pandas
+- Matplotlib
+- (Optional) SciPy, scikit-learn
 
-    *Day 15–17*: Build Problem Environment
+Install dependencies using:
 
-    Examples:
-    - If multi-armed bandit:
-    - Simulate reward distributions
-    - Encode context as angles
-    - Use QML model to choose arm
+```bash
+    pip install numpy matplotlib scikit-learn jupyter
+```
 
-    If game theory:
-    - Encode opponent behavior vectors
-    - Train QML model to classify best response
+---
 
-    *Day 18–20*: Train & Evaluate QML Model
+## ▶️ How to Run
 
-    Train with gradient descent
+1. Clone the repository:
 
-    Use 4–8 qubits only (for simulators)
-    Track:
-    - accuracy
-    - reward
-    - regret
-    - stability
+    ```bash
+        git clone https://github.com/TechMLW/QuantFP
+        cd QuantFP
+    ```
 
-    *Day 21*: Compare with Classical Models
-    
-    Team C leads baseline models:
-    - Logistic regression
-    - Shallow neural network
-    - SVM
+2. Launch Jupyter Notebook:
 
-    Make comparison plots:
-    - Accuracy vs iterations
-    - Reward vs episodes
-    - Decision quality
+    ```bash
+        jupyter notebook
+    ```
 
-    Deliverables by end of Week 3:  
-    ✔ Fully trained QML and classical models  
-    ✔ Performance comparison  
-    ✔ Preliminary results  
+3. Open any .ipynb file and run the cells sequentially.
+
+---
+
+## 🎯 Purpose
+
+This repository is intended for:
+
+- Learning core machine learning and reinforcement learning algorithms
+- Academic coursework and self-study
+- Experimentation with algorithmic concepts from scratch
+
+---
